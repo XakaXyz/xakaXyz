@@ -1,18 +1,18 @@
-# 🚀 SAKATA BAILEYS
+# 🚀 XAKAMODS BAILEYS
 
 <p align="center">
-  <img src="https://j.top4top.io/p_3965u41qq1.jpg" width="160" alt="SAKATA BAILEYS">
+  <img src="https://j.top4top.io/p_3965u41qq1.jpg" width="160" alt="XAKAMODS BAILEYS">
 </p>
 
 <p align="center">
   <b>Advanced WhatsApp Web API Library</b><br>
-  Modified Baileys by Sakata Official
+  Modified Baileys by XakaXyz Official
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/stars/SakataOffcReal/baileys?style=for-the-badge">
-  <img src="https://img.shields.io/github/forks/SakataOffcReal/baileys?style=for-the-badge">
-  <img src="https://img.shields.io/github/license/SakataOffcReal/baileys?style=for-the-badge">
+  <img src="https://img.shields.io/github/stars/xakaxyz/baileys?style=for-the-badge">
+  <img src="https://img.shields.io/github/forks/xakaxyz/baileys?style=for-the-badge">
+  <img src="https://img.shields.io/github/license/xakaxyz/baileys?style=for-the-badge">
   <img src="https://img.shields.io/badge/Node.js-21%2B-green?style=for-the-badge">
 </p>
 
@@ -20,7 +20,7 @@
 
 ## 📖 Introduction
 
-SAKATA BAILEYS is a modified WhatsApp Web API library based on WhiskeySockets Baileys, developed by Sakata Official.
+SAKATA BAILEYS is a modified WhatsApp Web API library based on WhiskeySockets Baileys, developed by Xaka Official.
 
 Designed for WhatsApp bot developers with enhanced messaging capabilities, Rich Messages, authentication support, and additional WhatsApp features.
 
@@ -34,7 +34,7 @@ SAKATA BAILEYS can be installed directly from GitHub.
 
 Install using npm:
 
-    npm install github:SakataOffcReal/baileys
+    npm install github:xakaxyz/baileys
 
 ### Method 2 — Package.json
 
@@ -42,7 +42,7 @@ Add the following configuration to your `package.json`:
 
     {
       "dependencies": {
-        "@whiskeysockets/baileys": "github:SakataOffcReal/baileys",
+        "@whiskeysockets/baileys": "github:xakaxyz/baileys",
         "jimp": "^1.6.1"
       }
     }
@@ -116,7 +116,7 @@ Supported message types:
 Example usage:
 
     await sock.sendMessage(m.chat, {
-      text: "Sakata #1"
+      text: "Xaka #1"
     }, {
       participant: true
     });
@@ -156,14 +156,14 @@ Having trouble installing or configuring SAKATA BAILEYS?
 
 Contact the developer for assistance.
 
-- Developer: [@sakata_real](https://t.me/sakata_real)
-- Update Channel: [@infobaileys](https://t.me/infobaileys)
+- Developer: [@XakaOffcial](https://t.me/ccowoningung)
+- Update Channel: [@infobaileys](https://t.me/xakamods)
 
 ---
 
 <p align="center">
-  <b>🚀 SAKATA BAILEYS</b><br>
+  <b>🚀 XAKAMODS BAILEYS</b><br>
   Modified WhatsApp Web API By Sakata Official
   <br><br>
-  Made with ❤️ by Sakata Official
+  Made with ❤️ by Xaka Official
 </p>
