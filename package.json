@@ -1,9 +1,9 @@
 {
-  "name": "@SakataOffcReal/baileys",
+  "name": "@xakaxyz/baileys",
   "type": "module",
   "version": "2.0.0",
   "description": "Baileys - sakata fork of Baileys: WhatsApp Web WebSocket library with merged extra socket layers (privacy, interop, GraphQL, message builder), sticker packs and SQLite auth state",
-  "keywords": [
+  "xakaxyz": [
     "sakata",
     "baileys",
     "whatsapp",
@@ -14,13 +14,13 @@
     "wabail",
     "whatsapp-bot"
   ],
-  "homepage": "t.me/sakata_real",
+  "homepage": "t.me/Ccowobingung",
   "repository": {
     "type": "git",
-    "url": "t.me/sakata_real"
+    "url": "t.me/Ccowobingung"
   },
   "license": "MIT",
-  "author": "SakataOffc",
+  "author": "XakaMods",
   "main": "lib/index.js",
   "files": [
     "lib/**/*",
