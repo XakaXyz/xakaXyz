@@ -28,7 +28,7 @@ Designed for WhatsApp bot developers with enhanced messaging capabilities, Rich 
 
 ## 📦 Installation
 
-SAKATA BAILEYS can be installed directly from GitHub.
+XAKAMODS BAILEYS can be installed directly from GitHub.
 
 ### Method 1 — GitHub Installation (Recommended)
 
