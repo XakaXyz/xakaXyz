@@ -163,7 +163,7 @@ Contact the developer for assistance.
 
 <p align="center">
   <b>🚀 XAKAMODS BAILEYS</b><br>
-  Modified WhatsApp Web API By Sakata Official
+  Modified WhatsApp Web API By Xaka Official
   <br><br>
   Made with ❤️ by Xaka Official
 </p>
