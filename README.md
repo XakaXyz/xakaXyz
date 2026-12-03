@@ -20,7 +20,7 @@
 
 ## 📖 Introduction
 
-SAKATA BAILEYS is a modified WhatsApp Web API library based on WhiskeySockets Baileys, developed by Xaka Official.
+XAKA BAILEYS is a modified WhatsApp Web API library based on WhiskeySockets Baileys, developed by Xaka Official.
 
 Designed for WhatsApp bot developers with enhanced messaging capabilities, Rich Messages, authentication support, and additional WhatsApp features.
 
